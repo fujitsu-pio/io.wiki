@@ -1,8 +1,6 @@
-Try personium.io on your machine
-====
+#### Overview
 
 This procedure sets up personium.io on 1VM using vagrant + ansible.
-
 You can easily set up on your machine and try to explore personium.io APIs.
 
 \* This procedure is tested with VirtualBox 4.3.20 and Vagrant 1.7.2.
