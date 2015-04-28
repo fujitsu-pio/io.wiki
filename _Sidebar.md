@@ -1,5 +1,5 @@
 Overview
-
+[Important Information](https://github.com/personium/io/wiki/Important-Information)
 
 
 Deployment
