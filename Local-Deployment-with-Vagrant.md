@@ -76,6 +76,19 @@ Before you run `vagrant up` ,
 
 3. After completing proxy setting, run ```vargrant up```.
 
+#### Administration
+
+To start processes manually, use following commands.
+
+
+        sudo service elasticsearch start
+        sudo service logback start
+        sudo service memcached_lock start
+        sudo service memcached_cache start
+        sudo service nginx start
+        sudo service tomcat start
+
+
 #### Information of personium.io that you set up
 
 If you set up personium.io in above procedure , personium.io is constructed as below.
