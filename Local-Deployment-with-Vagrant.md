@@ -23,7 +23,11 @@ Ok, let's start to set up personium.io!
 
 4. Change to io-vagrant-ansible directory under the local repository you cloned, and run vagrant up. \* This process takes around 30 min.
 
+   \* If your network is under proxy, please read "For proxy environment" below.
+
+
    \* It sometimes happens that tomcat's start is failed because it takes more than 60 seconds. But tomcat is usually running, so please go to next step ignoring that.
+
 
 	```bash
 	$ cd ./io-vagrant-ansible
@@ -54,7 +58,7 @@ Ok, let's start to set up personium.io!
 	{"d":{"results":{"__metadata":{"uri":"http:\/\/localhost:1210\/__ctl\/Cell('sample')","etag":"W\/\"1-1422275532964\"","type":"UnitCtl.Cell"},"Name":"sample","__published":"\/Date(1422275532964)\/","__updated":"\/Date(1422275532964)\/"}}}
 	```
 
-\* If your network is under a proxy server...
+#### For proxy environment
 
 Before you run `vagrant up` ,
 
