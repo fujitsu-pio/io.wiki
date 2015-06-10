@@ -63,9 +63,3 @@ For either case, please make sure that
 
  - dc1-core can send http request to dc1-engine server
  - dc1-engine can resolve domainname and send http request to the endpoint of the personium.io with domain name.
-
-
-##Authentic Data Store(ADS)
-For production use, using ADS is strongly recomennded to keep your data safe.
-
-
