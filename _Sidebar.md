@@ -10,5 +10,3 @@ Deployment
 Development
 
 [API Reference](http://personium.io/docs/)
-
-test
