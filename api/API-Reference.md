@@ -1,6 +1,3 @@
-h1. Persona Container APIs （Cell APIs)
-
-{{>toc}}
 
 h2. Overview
 
