@@ -111,7 +111,7 @@
 
 ## Box
 
-### Retireve Box Metadata
+### Retrieve Box Metadata
 * [Retrieve Box Metadata]()
 
 
