@@ -121,7 +121,7 @@
 * [Create Collection]()
 * [Move Collection]()
 * [Set Collection Properties]()
-* [Retireve Collection Properties]()
+* [Retrieve Collection Properties]()
 * [Delete Collection]()
 
 
