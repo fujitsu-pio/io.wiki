@@ -1,4 +1,3 @@
-#Special Characters
 Following character inclueded in response will be escaped.
 
 |Name/Description|Control characters(Unicode)|escaped character|
