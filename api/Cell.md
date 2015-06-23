@@ -1,6 +1,6 @@
-#Create  Cell
+##Create  Cell
 
-##Overview
+###Overview
 
 
 Create a new cell.
@@ -11,11 +11,11 @@ Create a new cell.
 * Content-Type header of the response is always application/json. The response body appears in json format.
 * If you specify an atom as a $format query option, correctness of the response is not confirmed.
 
-##Requirements
+###Requirements
 
 Master Token or Unit User Token is required to use this API.
 
-##Request
+###Request
 
 #####Request URL
 ```URL
@@ -63,7 +63,7 @@ curl 'https://fqdn/__ctl/Cell' -X POST -v -k \
 
 
 
-##Response
+###Response
 
 #####Status Code
 201
@@ -133,9 +133,9 @@ In response we get JSON Object, the JSON object is a defined object (sub-objects
 
 
 
-#Retrieve  Cell
+##Retrieve  Cell
 
-##Overview
+###Overview
 
 
 Retrieve information of cell.
@@ -146,11 +146,11 @@ Retrieve information of cell.
 * Content-Type header of the response is always application/json. The response body appears in json format.
 * If you specify an atom as a $format query option, correctness of the response is not confirmed.
 
-##Requirements
+###Requirements
 
 Master Token or Unit User Token is required to use this API.
 
-##Request
+###Request
 
 #####Request URL
 
@@ -200,7 +200,7 @@ curl "https://fqdn/__ctl/Cell('Cell')" -X GET -v -k \
 ```
 
 
-##Response
+###Response
 
 #####Status Code
 200
