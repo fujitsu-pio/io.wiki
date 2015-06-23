@@ -47,7 +47,7 @@ JSON
 
 |Property Name|Description|Value|Required|Notes|
 |:------------|:----------|:-------|:----|:----|
-|Name|Cell Name|Number of digits: 1-128<br>Character types: a single-byte alphanumeric characters, - (hyphen characters),\_(underscore characters)<br>First character must not be \_ or :|No||
+|Name|Cell Name|Number of digits: 1-128<br>Character types: a single-byte alphanumeric characters, \-(hyphen characters),\_(underscore characters)<br>First character must not be "\_" or ":|No||
 
 
 ######Example
