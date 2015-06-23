@@ -1,5 +1,3 @@
-####Error
-
 |Code|Message|Description|Notes|
 |:---|:------|:----------|:----|
 |400|Bad Request|Format of the request header is invalid<br>Format of the request body is invalid||
