@@ -59,6 +59,10 @@ JSON
 #####Status Code
 201
 
+In case of error, please check following
+[Error](https://github.com/personium/io/wiki/Error)
+
+
 #####Response Header
 
 |Header Name|Description|Notes|
@@ -110,33 +114,6 @@ In response we get JSON Object, the JSON object is a defined object (sub-objects
     }
 }
 ```
-
-######Special Characters
-Following character inclueded in response will be escaped.
-
-|Name/Description|Control characters(Unicode)|escaped character|
-|:---------------|:--------------------------|:----------------|
-|BACKSPACE|U+0008|	\b|
-|CHARACTER TABULATION|U+0009|\t|
-|LINE FEED|U+000A|\n|
-|FORM FEED|U+000C|\f|
-|CARRIAGE RETURN|U+000D|\r|
-|SOLIDUS|U+002F|\/|
-|REVERSE SOLIDUS|U+005C|\\|
-|Other| U+0000 - U+0007<br>U+000B<br>U+000E - U+0015<br>U+0017 - U+001F<br>U+007F|\u{character}<br><br>Example<br>\u0000|
-
-####Error
-
-#####Error Code
-|Code|Message|Description|Notes|
-|:---|:------|:----------|:----|
-|400|Bad Request|Format of the request header is invalid<br>Format of the request body is invalid||
-|401|Unauthorized|Authentication Token is invalid||
-|403|Forbidden|Access privilege are insufficient||
-|404|Not Found|Specifies the resource that does not exist||
-|405|Method Not Allowed|Specifies that the request method is not allowed||
-|409|The entity already exists.|If the name of the cell in "_Domain.Name" and "Name" are same||
-
 #####Response Body
 |object|Name(Key)|Type|Value|
 |:-----|:--------|:---|:----|
@@ -219,6 +196,8 @@ None
 #####Status Code
 200
 
+In case of error, please check following
+[Error](https://github.com/personium/io/wiki/Error)
 
 #####Response Body
 
@@ -260,39 +239,6 @@ In response we get JSON Object, the JSON object is a defined object (sub-objects
 }
 ```
 
-######Special Characters
-Following character inclueded in response will be escaped.
-
-|Name/Description|Control characters(Unicode)|escaped character|
-|:---------------|:--------------------------|:----------------|
-|BACKSPACE|U+0008|	\b|
-|CHARACTER TABULATION|U+0009|\t|
-|LINE FEED|U+000A|\n|
-|FORM FEED|U+000C|\f|
-|CARRIAGE RETURN|U+000D|\r|
-|SOLIDUS|U+002F|\/|
-|REVERSE SOLIDUS|U+005C|\\|
-|Other| U+0000 - U+0007<br>U+000B<br>U+000E - U+0015<br>U+0017 - U+001F<br>U+007F|\u{character}<br><br>Example<br>\u0000|
-
-####Error
-
-#####Error Code
-|Code|Message|Description|Notes|
-|:---|:------|:----------|:----|
-|400|Bad Request|Format of the request header is invalid<br>Format of the request body is invalid||
-|401|Unauthorized|Authentication Token is invalid||
-|403|Forbidden|Access privilege are insufficient||
-|404|Not Found|Specifies the resource that does not exist||
-|405|Method Not Allowed|Specifies that the request method is not allowed||
-|409|The entity already exists.|If the name of the cell in "_Domain.Name" and "Name" are same||
-
-#####Response Body
-|object|Name(Key)|Type|Value|
-|:-----|:--------|:---|:----|
-|root|code|string|Error code|
-|ルート|message|object|object{1}|
-|{1}|lang|string|language<br>fixed:en|
-|{1}|value|string|Error Message|
 
 
 ###CURL Example
