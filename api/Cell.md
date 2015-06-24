@@ -22,7 +22,7 @@ Master Token or Unit User Token is required to use this API.
 /__ctl/Cell
 ```
 
-#####Method 
+#####Method
 POST
 
 #####Request Query
@@ -117,19 +117,12 @@ In response we get JSON Object, the JSON object is a defined object (sub-objects
        "__metadata":{
           "etag":"1-1347498017297",
           "type":"UnitCtl.Cell",
-          "uri":"https://sample.jp.fujitsu.com/__ctl/Cell(Name='cellname',_Domain.Name=null)" 
+          "uri":"https://sample.jp.fujitsu.com/__ctl/Cell(Name='cellname',_Domain.Name=null)"
          }
        }
     }
 }
 ```
-#####Response Body
-|object|Name(Key)|Type|Value|
-|:-----|:--------|:---|:----|
-|root|code|string|Error code|
-|root|message|object|object{1}|
-|{1}|lang|string|language<br>fixed:en|
-|{1}|value|string|Error Message|
 
 
 
@@ -169,7 +162,7 @@ or
 
 If you omit the parameter _Domain.Name, personium.io process it as null is specified.
 
-#####Method 
+#####Method
 GET
 
 #####Request Query
@@ -241,12 +234,9 @@ In response we get JSON Object, the JSON object is a defined object (sub-objects
        "__metadata":{
           "etag":"1-1347498017297",
           "type":"UnitCtl.Cell",
-          "uri":"https://sample.jp.fujitsu.com/__ctl/Cell(Name='cellname',_Domain.Name=null)" 
+          "uri":"https://sample.jp.fujitsu.com/__ctl/Cell(Name='cellname',_Domain.Name=null)"
          }
        }
     }
 }
 ```
-
-
-
