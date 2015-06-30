@@ -5,6 +5,8 @@
 
 Common Specification
 
+[OData Common Query](https://github.com/personium/io/wiki/OData-Common-Query)
+
 [Error](https://github.com/personium/io/wiki/Error)
 
 [Special Characters](https://github.com/personium/io/wiki/Special-Characters)
