@@ -296,18 +296,18 @@ GET
 
 #####Request Query
 
-* [$select query]()
-* [$expand query]()
-* [$format query]()
+* [$select query](https://github.com/personium/io/wiki/OData-Common-Query#select)
+* [$expand query](https://github.com/personium/io/wiki/OData-Common-Query#expand)
+* [$format query](https://github.com/personium/io/wiki/OData-Common-Query#format)
 
 follows are avialable when result is a list.
 
-* [$filter query]()
-* [$inlinecount query]()
-* [$orderby query]()
-* [$top query]()
-* [$skip query]()
-* [full text search query]()
+* [$filter query](https://github.com/personium/io/wiki/OData-Common-Query#filter)
+* [$inlinecount query](https://github.com/personium/io/wiki/OData-Common-Query#inlinecount)
+* [$orderby query](https://github.com/personium/io/wiki/OData-Common-Query#orderby)
+* [$top query](https://github.com/personium/io/wiki/OData-Common-Query#top)
+* [$skip query](https://github.com/personium/io/wiki/OData-Common-Query#skip)
+* [full text search query](https://github.com/personium/io/wiki/OData-Common-Query#fulltextsearch)
 
 
 #####Request Header
