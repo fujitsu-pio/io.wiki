@@ -1,4 +1,3 @@
-#Special Characters
 Following character inclueded in response will be escaped.
 
 |Name/Description|Control characters(Unicode)|escaped character|
@@ -11,4 +10,3 @@ Following character inclueded in response will be escaped.
 |SOLIDUS|U+002F|\/|
 |REVERSE SOLIDUS|U+005C|\\|
 |Other| U+0000 - U+0007<br>U+000B<br>U+000E - U+0015<br>U+0017 - U+001F<br>U+007F|\u{character}<br><br>Example<br>\u0000|
-
