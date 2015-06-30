@@ -8,10 +8,6 @@
 * [Update Cell](https://github.com/personium/io/wiki/Cell#update)
 * [Delete Cell](https://github.com/personium/io/wiki/Cell#delete)
 * [Delete Cell(Recursive)](https://github.com/personium/io/wiki/Cell#deleterecursive)
-* [Retrieve Cell Metadata]()
-* [Retrieve Cell AtomPub Service Document]()
-
-
 
 ### Authentication & Authorization
 * [Authentication]()
