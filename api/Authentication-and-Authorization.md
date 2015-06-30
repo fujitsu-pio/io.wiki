@@ -7,7 +7,7 @@
 
 ###Overview
 
-Provide "OAuth2.0" Token endpoint" to Exchange authorization grant (authenticate an account or using token) for an access token.
+Provide "OAuth2.0" Token endpoint" to exchange authorization grant (authenticate an account or using token) for an access token.
 
 2 types of access token are obtainable in this endpoint.
 
