@@ -38,6 +38,7 @@
 * [Update Account]()
 * [Delete Account]()
 * [Change Password]()
+* [Account Privilege Promotion]()
 
 
 ### Role
