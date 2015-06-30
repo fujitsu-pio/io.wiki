@@ -1,3 +1,7 @@
+This new API Reference will be available soon.
+
+ [Current version](http://personium.io/docs/) 
+
 ## Cell
 
 ### Cell
