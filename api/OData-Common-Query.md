@@ -15,7 +15,7 @@ Follows are avialable when retireving list.
 * [full text search query](#fulltextsearch)
 
 
-##<a name="$select">$select query
+##<a name="select">$select query
 
 ### Overview
 
@@ -50,7 +50,7 @@ Specifies all properties
 ```shell
 $select=*
 ```
-##<a name="$expand">$expand query
+##<a name="expand">$expand query
 
 ### Overview
 
@@ -89,10 +89,10 @@ Retrieve Animal from Keeper.
 $expand=_Animal
 ```
 
-##<a name="$format">$format query
-##<a name="$filter">$filter query
-##<a name="$inlinecount">$inlinecount query
-##<a name="$orderby">$orderby query
-##<a name="$top">$top query
-##<a name="$skip">$skip query
-##<a name="$fulltextsearch">full text search query
+##<a name="format">$format query
+##<a name="filter">$filter query
+##<a name="inlinecount">$inlinecount query
+##<a name="orderby">$orderby query
+##<a name="top">$top query
+##<a name="skip">$skip query
+##<a name="fulltextsearch">full text search query
