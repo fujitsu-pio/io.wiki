@@ -180,9 +180,9 @@ GET
 
 #####Request Query
 
-* [$select query]()
-* [$expand query]()
-* [$format query]()
+* [$select query](https://github.com/personium/io/wiki/OData-Common-Query#select)
+* [$expand query](https://github.com/personium/io/wiki/OData-Common-Query#expand)
+* [$format query](https://github.com/personium/io/wiki/OData-Common-Query#format)
 
 
 #####Request Header
