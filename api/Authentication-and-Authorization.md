@@ -1,5 +1,5 @@
 * [Authentication](#authentication)
-* [Authorization](authorization)
+* [Authorization](#authorization)
 
 ##<a name="authentiation">Authentication
 
