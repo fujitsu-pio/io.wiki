@@ -89,10 +89,10 @@ Retrieve Animal from Keeper.
 $expand=_Animal
 ```
 
-##<a name="$select">$format query
+##<a name="$format">$format query
 ##<a name="$filter">$filter query
 ##<a name="$inlinecount">$inlinecount query
-##<a name="$inlinecount">$orderby query
+##<a name="$orderby">$orderby query
 ##<a name="$top">$top query
 ##<a name="$skip">$skip query
 ##<a name="$fulltextsearch">full text search query
