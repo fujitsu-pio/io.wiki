@@ -2,12 +2,12 @@
 
 ### Cell Operation
 
-* [Create Cell]()
-* [Retrieve Cell]()
-* [Search Cell]()
-* [Update Cell]()
-* [Delete Cell]()
-* [Delete Cell(Recursive)]()
+* [Create Cell](https://github.com/personium/io/wiki/Cell#create)
+* [Retrieve Cell](https://github.com/personium/io/wiki/Cell#retrieve)
+* [Search Cell](https://github.com/personium/io/wiki/Cell#search)
+* [Update Cell](https://github.com/personium/io/wiki/Cell#update)
+* [Delete Cell](https://github.com/personium/io/wiki/Cell#delete)
+* [Delete Cell(Recursive)](https://github.com/personium/io/wiki/Cell#deleterecursive)
 
 
 ### Authentication/Authorization
@@ -251,7 +251,7 @@
 * [Retreive Unit Status]()
 
 
-### Unit Metadata 
+### Unit Metadata
 * [Retieve Unit Metadata]()
 
 ### Cross Domain Access Control
@@ -265,5 +265,3 @@
 ### Limitations
 
 * [API Limitations]()
-
-
