@@ -2,6 +2,7 @@
 
 [Cell](https://github.com/personium/io/wiki/Cell)
 
+[Authentication & Authorization](https://github.com/personium/io/wiki/Authentication-and-Authorization)
 
 Common Specification
 
