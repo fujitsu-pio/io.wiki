@@ -10,7 +10,7 @@
 * [Delete Cell(Recursive)](https://github.com/personium/io/wiki/Cell#deleterecursive)
 
 
-### Authentication/Authorization
+### Authentication & Authorization
 * [Authentication]()
 * [Authorization]()
 * [Privilege Promotion]()
