@@ -1,6 +1,6 @@
 ## Cell
 
-### Cell Operation
+### Cell
 
 * [Create Cell](https://github.com/personium/io/wiki/Cell#create)
 * [Retrieve Cell](https://github.com/personium/io/wiki/Cell#retrieve)
@@ -263,5 +263,11 @@
 ## Common Specification
 
 ### Limitations
+
+* [OData Common Query](https://github.com/personium/io/wiki/OData-Common-Query)
+
+* [Error](https://github.com/personium/io/wiki/Error)
+
+* [Special Characters](https://github.com/personium/io/wiki/Special-Characters)
 
 * [API Limitations]()
