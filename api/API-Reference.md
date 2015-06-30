@@ -8,13 +8,27 @@
 * [Update Cell](https://github.com/personium/io/wiki/Cell#update)
 * [Delete Cell](https://github.com/personium/io/wiki/Cell#delete)
 * [Delete Cell(Recursive)](https://github.com/personium/io/wiki/Cell#deleterecursive)
+* [Retrieve Cell Metadata]()
+* [Retrieve Cell AtomPub Service Document]()
+
 
 
 ### Authentication & Authorization
 * [Authentication]()
 * [Authorization]()
-* [Privilege Promotion]()
-* [Change Password]()
+
+### Cell Access Control
+* [Configure ACL Settings]()
+* [Retrieve Cell Properties]()
+* [Update Cell Properties]()
+
+
+#### Link Account,Role,Box, ExternalCell,Relation, External Role
+* [Register Link]()
+* [Register Link(via Navigation Property)]()
+* [Search Link]()
+* [Search Link(via Navigation Property)]()
+* [Delete Link]()
 
 
 ### Account
@@ -23,6 +37,7 @@
 * [Search Account]()
 * [Update Account]()
 * [Delete Account]()
+* [Change Password]()
 
 
 ### Role
@@ -38,6 +53,12 @@
 * [Search Box]()
 * [Update Box]()
 * [Delete Box]()
+* [Resolve Box URL]()
+* [Install Box]()
+
+[Box Archive File Specification]()
+
+
 
 ### External Cell
 * [Register External Cell]()
@@ -63,26 +84,7 @@
 * [Delete External Role]()
 
 
-#### Link Account,Role,Box, ExternalCell,Relation, External Role
-* [Register Link]()
-* [Register Link(via Navigation Property)]()
-* [Search Link]()
-* [Search Link(via Navigation Property)]()
-* [Delete Link]()
 
-
-
-
-### Access Control
-* [Configure ACL Settings]()
-* [Retrieve Cell Properties]()
-* [Update Cell Properties]()
-
-### Box Installation
-* [Resolve Box URL]()
-* [Install Box]()
-
-* [Box Archive File Specification]()
 
 
 ### Event
@@ -91,9 +93,6 @@
 * [Retrieve Log File]()
 
 
-### Metadata
-* [Retrieve Cell Metadata]()
-* [Retrieve AtomPub Service Document]()
 
 ### Message
 
@@ -111,11 +110,14 @@
 
 ## Box
 
-### Retrieve Box Metadata
+#### Retrieve Box Metadata
 * [Retrieve Box Metadata]()
 
 
-### WebDAV
+#### Box Access Control
+
+* [Configure Box ACL Settings]()
+
 
 #### Collection
 * [Create Collection]()
@@ -134,10 +136,6 @@
 * [Retrieve File Properties]()
 * [Set File Properties]()
 
-
-#### Access Control
-
-* [Configure ACL Settings]()
 
 
 ### OData Service Collection
