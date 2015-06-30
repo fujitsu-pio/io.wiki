@@ -19,7 +19,7 @@
 * [Update Cell Properties]()
 
 
-#### Link Account,Role,Box, ExternalCell,Relation, External Role
+### Link
 * [Register Link]()
 * [Register Link(via Navigation Property)]()
 * [Search Link]()
@@ -43,18 +43,6 @@
 * [Search Role]()
 * [Update Role]()
 * [Delete Role]()
-
-### Box
-* [Create Box]()
-* [Retrieve Box]()
-* [Search Box]()
-* [Update Box]()
-* [Delete Box]()
-* [Resolve Box URL]()
-* [Install Box]()
-
-[Box Archive File Specification]()
-
 
 
 ### External Cell
@@ -80,14 +68,17 @@
 * [Update External Role]()
 * [Delete External Role]()
 
+### Box
+* [Create Box]()
+* [Retrieve Box]()
+* [Search Box]()
+* [Update Box]()
+* [Delete Box]()
+* [Resolve Box URL]()
+* [Install Box]()
 
+[Box Archive File Specification]()
 
-
-
-### Event
-* [Event Overview]()
-* [Create Event]()
-* [Retrieve Log File]()
 
 
 
@@ -105,9 +96,14 @@
 * [Approve Received Message]()
 
 
+### Event
+* [Event Overview]()
+* [Create Event]()
+* [Retrieve Log File]()
+
+
 ## Box
 
-#### Retrieve Box Metadata
 * [Retrieve Box Metadata]()
 
 
@@ -188,7 +184,7 @@
 * [Delete Complex Type Property]()
 
 
-#### OData Service Schema links
+#### OData Service Schema link
 
 * [Create OData Service Schema link]()
 * [Create OData Service Schema link(via Navigation Property)]()
