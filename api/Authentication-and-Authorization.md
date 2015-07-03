@@ -1,9 +1,11 @@
 ##<a name="overview">Overview
 
-Personium.io use the OAuth2 Authorization Framework, the industry standard, to allow many types of application to access resources on personium.io in secure way. Personium.io privide 2 types of grant "Resouce Owner Password Credentials Grant" and "Implicit Grant" and endpoints required for these grant types.
+Personium.io use the OAuth2 Authorization Framework, the industry standard, to allow many types of application to access resources on personium.io in secure way. Currently, personium.io supports 2 types of grant "Resouce Owner Password Credentials Grant" and "Implicit Grant".
 
-Also, in some part, personium.io specify extensions to achieve
-authorization based on the trust between cells( For example, cell local token and trans-cell acceess) but basic idea is on OAuth2.0.
+Also, personium.io specify two types of access token to achieve authorization based on the trust between cells.
+
+* **cell local token**, used for accessing cell which issued the token.  
+* **trans-cell token**, used for sending other cell to obtain cell local token of the cell.
 
 
 ##<a name="ropc">Resouce Owner Password Credentials Grant
@@ -139,17 +141,18 @@ https://tools.ietf.org/html/rfc6749#section-4.2
 ###Overview
 This endpoint is used for following purpose.
 
-* Exchange authorization grant (Account/Password, trans-cell token) for an access token.
-* Refresh Access Token
+* Exchange authorization grant for an access token.(Resource Owner password Credentials Grant)
+* Refresh Access Token.
+
+Following are valid to exchange for  access token in personium.io.
+
+**Account and Password**
 
 If Account/Password authentication fails, authentiation request for the account will be locked for 1 second.If authentication is requested while account is locked, error will be returned and lock period will be extend for 1 second.
 
-2 types of access token are obtainable in this endpoint.
+**Trans-cell Token**
 
-* cell local token, used for accessing cell which issued the token.  
-* trans-cell token, used for sending other cell to obtain cell local token of the cell.
-
-
+This is extended specification in personium.io.
 
 
 
