@@ -13,9 +13,7 @@ This new API Reference will be available soon.
 * [Delete Cell](https://github.com/personium/io/wiki/Cell#delete)
 * [Delete Cell(Recursive)](https://github.com/personium/io/wiki/Cell#deleterecursive)
 
-### Authentication & Authorization
-* [Obtain Access Token](https://github.com/personium/io/wiki/Authentication-and-Authorization#token)
-* [Obtain Authorization](https://github.com/personium/io/wiki/Authentication-and-Authorization#authorization)
+### [Authentication & Authorization](https://github.com/personium/io/wiki/Authentication-and-Authorization)
 
 ### Cell Access Control
 * [Configure ACL Settings]()
