@@ -12,7 +12,7 @@ Below is the flow defined in RFC6749.
 In personium.io, [Token Endpoint](#tokenendpoint) exists on each cells you created.
 
 
-```shell
+```text
 +----------+
 | Resource |
 |  Owner   |
@@ -57,7 +57,7 @@ Below is the flow defined in RFC6749.
 In personium.io,[Authorization Endpoint](#authorizationendpoint) and [Token Endpoint](#tokenendpoint) exists on each cells you created.
 
 
-```shell
+```text
 +----------+
 | Resource |
 |  Owner   |
@@ -129,8 +129,10 @@ The flow illustrated in Figure 4 includes the following steps:
 
 (G)  The user-agent passes the access token to the client.
 
+https://tools.ietf.org/html/rfc6749#section-4.2
 
 ```
+
 
 ##<a name="endpoints">Endpoints
 
