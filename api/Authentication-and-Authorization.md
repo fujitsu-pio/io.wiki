@@ -134,28 +134,22 @@ https://tools.ietf.org/html/rfc6749#section-4.2
 ```
 
 
-##<a name="endpoints">Endpoints
-
-
-###<a name="tokenendpoint">Token Endpoint
+##<a name="tokenendpoint">Token Endpoint
 
 ###Overview
+This endpoint is used for following purpose.
 
-* Exchange authorization grant (authenticate an account or using token) for an access token.
+* Exchange authorization grant (Account/Password, trans-cell token) for an access token.
 * Refresh Access Token
+
+If Account/Password authentication fails, authentiation request for the account will be locked for 1 second.If authentication is requested while account is locked, error will be returned and lock period will be extend for 1 second.
 
 2 types of access token are obtainable in this endpoint.
 
 * cell local token, used for accessing cell which issued the token.  
 * trans-cell token, used for sending other cell to obtain cell local token of the cell.
 
-Also, the endpoint provides 3 methods to obtain an access token.
 
-
-#####Account Authentication
-Specify an account and authenticate with the password of the account and obtain access token.
-
-If authentication fails, authentiation request for the account will be locked for 1 second.If authentication is requested while account is locked, error will be returned and lock period will be extend for 1 second.
 
 
 
@@ -273,6 +267,6 @@ In response we get JSON Object, the JSON object is a defined object (sub-objects
 
 ```
 
-###<a name="authorizationendpoint">Authorization Endpoint
+##<a name="authorizationendpoint">Authorization Endpoint
 
 ###Overview
