@@ -188,7 +188,7 @@ GET
 
 |Query Name|Description|Value|Required|Notes|
 |:------|:---|:-----|:----|:---|
-|dc_cookie_peer|Authenticate with cookie|Value of 'dc_cookie_peer' returned from Authentication API|No|Valid when not specified Authentication header|
+|dc_cookie_peer|Authenticate with cookie|Value of 'dc_cookie_peer' returned from Authentication API|No|Invalid when specified Authentication header|
 
 * [$select query](https://github.com/personium/io/wiki/OData-Common-Query#select)
 * [$expand query](https://github.com/personium/io/wiki/OData-Common-Query#expand)
@@ -316,7 +316,7 @@ GET
 
 |Query Name|Description|Value|Required|Notes|
 |:------|:---|:-----|:----|:---|
-|dc_cookie_peer|Authenticate with cookie|Value of 'dc_cookie_peer' returned from Authentication API|No|Valid when not specified Authentication header|
+|dc_cookie_peer|Authenticate with cookie|Value of 'dc_cookie_peer' returned from Authentication API|No|Invalid when specified Authentication header|
 
 * [$select query](https://github.com/personium/io/wiki/OData-Common-Query#select)
 * [$expand query](https://github.com/personium/io/wiki/OData-Common-Query#expand)
@@ -473,7 +473,7 @@ PUT
 
 |Query Name|Description|Value|Required|Notes|
 |:------|:---|:-----|:----|:---|
-|dc_cookie_peer|Authenticate with cookie|Value of 'dc_cookie_peer' returned from Authentication API|No|Valid when not specified Authentication header|
+|dc_cookie_peer|Authenticate with cookie|Value of 'dc_cookie_peer' returned from Authentication API|No|Invalid when specified Authentication header|
 
 
 #####Request Header
@@ -579,7 +579,7 @@ DELETE
 
 |Query Name|Description|Value|Required|Notes|
 |:------|:---|:-----|:----|:---|
-|dc_cookie_peer|Authenticate with cookie|Value of 'dc_cookie_peer' returned from Authentication API|No|Valid when not specified Authentication header|
+|dc_cookie_peer|Authenticate with cookie|Value of 'dc_cookie_peer' returned from Authentication API|No|Invalid when specified Authentication header|
 
 #####Request Header
 
