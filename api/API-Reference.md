@@ -32,7 +32,7 @@ This new API Reference will be available soon.
 ### Account
 * [Create Account](https://github.com/personium/io/wiki/Account#create)
 * [Retrieve Account](https://github.com/personium/io/wiki/Account#retrieve)
-* [Search Account]((https://github.com/personium/io/wiki/Account#search)
+* [Search Account](https://github.com/personium/io/wiki/Account#search)
 * [Update Account](https://github.com/personium/io/wiki/Account#update)
 * [Delete Account](https://github.com/personium/io/wiki/Account#delete)
 * [Change Password](https://github.com/personium/io/wiki/Account#changepw)

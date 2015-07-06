@@ -626,6 +626,6 @@ In case of error, please check following page.
 None
 
 
-##<a name="changepassword">Change Password
+##<a name="changepw">Change Password
 
 ##<a name="privilegepromotion">Account Privilege Promotion
