@@ -624,3 +624,8 @@ In case of error, please check following page.
 #####Response Body
 
 None
+
+
+##<a name="changepassword">Change Password
+
+##<a name="privilegepromotion">Account Privilege Promotion
