@@ -47,7 +47,7 @@ No Request Query
 |:------|:---|:-----|:----|:---|
 |X-HTTP-Method-Override|Overrides method|Any|No|If this value is specified at the time of the request in the POST method, the specified value is used as a method|
 |X-Override|Overrides Header|${Name of the header to override}:${value}|No|Overrides the value of the HTTP header.If you want to override multiple headers, specify multiple X-Override.|
-|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|{Name of the header to override} $: $ {value}|
+|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|If not specified then set 'PCS-${UNIX Time}'|
 |Content-Type|Specifies the format of the request body|application/json|No|Default is [application/json]|
 |Accept|Specifies the format of the response body|application/json|No|Default is [application/json]|
 
@@ -191,7 +191,7 @@ GET
 |:------|:---|:-----|:----|:---|
 |X-HTTP-Method-Override|Overrides method|Any|No|If this value is specified at the time of the request in the POST method, the specified value is used as a method|
 |X-Override|Overrides Header|${Name of the header to override}:${value}|No|Overrides the value of the HTTP header.If you want to override multiple headers, specify multiple X-Override.|
-|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|{Name of the header to override} $: $ {value}|
+|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|If not specified then set 'PCS-${UNIX Time}'|
 |Accept|Specifies the format of the response body|application/json|No|Default is [application/json]|
 
 
@@ -316,7 +316,7 @@ follows are avialable when result is a list.
 |:------|:---|:-----|:----|:---|
 |X-HTTP-Method-Override|Overrides method|Any|No|If this value is specified at the time of the request in the POST method, the specified value is used as a method|
 |X-Override|Overrides Header|${Name of the header to override}:${value}|No|Overrides the value of the HTTP header.If you want to override multiple headers, specify multiple X-Override.|
-|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|{Name of the header to override} $: $ {value}|
+|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|If not specified then set 'PCS-${UNIX Time}'|
 |Accept|Specifies the format of the response body|application/json|No|Default is [application/json]|
 
 
@@ -452,7 +452,7 @@ No Request Query
 |:------|:---|:-----|:----|:---|
 |X-HTTP-Method-Override|Overrides method|Any|No|If this value is specified at the time of the request in the POST method, the specified value is used as a method|
 |X-Override|Overrides Header|${Name of the header to override}:${value}|No|Overrides the value of the HTTP header.If you want to override multiple headers, specify multiple X-Override.|
-|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|{Name of the header to override} $: $ {value}|
+|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|If not specified then set 'PCS-${UNIX Time}'|
 |Content-Type|Specifies the format of the request body|application/json|No|Default is [application/json]|
 |Accept|Specifies the format of the response body|application/json|No|Default is [application/json]|
 |If-Match|Specifies Etag|ETag Value|No|Default is [*]|
@@ -555,7 +555,7 @@ No Request Query
 |:------|:---|:-----|:----|:---|
 |X-HTTP-Method-Override|Overrides method|Any|No|If this value is specified at the time of the request in the POST method, the specified value is used as a method|
 |X-Override|Overrides Header|${Name of the header to override}:${value}|No|Overrides the value of the HTTP header.If you want to override multiple headers, specify multiple X-Override.|
-|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|{Name of the header to override} $: $ {value}|
+|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|If not specified then set 'PCS-${UNIX Time}'|
 |If-Match|Specifies Etag|ETag Value|No|Default is [*]|
 
 #####Request Body
@@ -644,7 +644,7 @@ No Request Query
 |:------|:---|:-----|:----|:---|
 |X-HTTP-Method-Override|Overrides method|Any|No|If this value is specified at the time of the request in the POST method, the specified value is used as a method|
 |X-Override|Overrides Header|${Name of the header to override}:${value}|No|Overrides the value of the HTTP header.If you want to override multiple headers, specify multiple X-Override.|
-|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|{Name of the header to override} $: $ {value}|
+|X-Dc-RequestKey|Value of RequestKey field to be output to the event log|Alphanumeric characters: up to 128, _ (underscore), and - (hyphen)|No|If not specified then set 'PCS-${UNIX Time}'|
 |X-Dc-Recursive|Enable recursieve relete|true<br>false|No|false or no header,return error 412|
 
 #####Request Body

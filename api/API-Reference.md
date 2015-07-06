@@ -30,13 +30,13 @@ This new API Reference will be available soon.
 
 
 ### Account
-* [Create Account]()
-* [Retrieve Account]()
-* [Search Account]()
-* [Update Account]()
-* [Delete Account]()
-* [Change Password]()
-* [Account Privilege Promotion]()
+* [Create Account](https://github.com/personium/io/wiki/Account#create)
+* [Retrieve Account](https://github.com/personium/io/wiki/Account#retrieve)
+* [Search Account](https://github.com/personium/io/wiki/Account#search)
+* [Update Account](https://github.com/personium/io/wiki/Account#update)
+* [Delete Account](https://github.com/personium/io/wiki/Account#delete)
+* [Change Password](https://github.com/personium/io/wiki/Account#changepw)
+* [Account Privilege Promotion](https://github.com/personium/io/wiki/Account#privilegepromotion)
 
 
 ### Role
