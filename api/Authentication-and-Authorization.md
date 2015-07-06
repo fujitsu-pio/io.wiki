@@ -8,56 +8,40 @@ Also, personium.io specify two types of access token to achieve authorization ba
 * **trans-cell token**, used for sending other cell to obtain cell local token of the cell.
 
 
+##<a name="Client Registration">Client Registration & Authentication
+
+To initiate flow, Client registration is required for authenticate client.
+For Resource Owner Password Credentials, it is possible to allow access from non-registered client.
+
+Following steps are required to register client.
+
+#####1. Create a cell used for client registration & authentication (application cell)
+* Create a cell.
+* Create an account used for client authentication in the cell.
+* If client authentication level is "confidential", then create a roll which name is "confidentialClient" and box is "\__".
+
+Create a Role used for client authentication in the cell and link to the account created.
+
+#####2. Set client information and client authentication requirement level to the resource.
+* Set URL of the application cell as schema to the box which is accessed from the client.
+* Set client authentication requirement level to the resource. More details, see [ client authentication requirement level]().
+* This cell can be same cell of the application cell or not.
+
+#####3. Retrieve client authentication information when required.
+
+* Send authentication requests to [the token endpoint](#tokenendpoint) of the application cell with created account.
+* "client secret", used in [Resouce Owner Password Credentials Grant]() is the token in response body.
+* "client id" is the URL of the application cell.
+
 ##<a name="ropc">Resouce Owner Password Credentials Grant
 
-Below is the flow defined in RFC6749.
-In personium.io, [Token Endpoint](#tokenendpoint) exists on each cells you created.
+client send requests to [the token endpoint](#tokenendpoint) of the cell which contain the resource with following.
+* Username and Password of the account used for authentication,in the request body.
+* Client authentication information with Authorization header or in request body.
 
-
-```text
-+----------+
-| Resource |
-|  Owner   |
-|          |
-+----------+
-     v
-     |    Resource Owner
-    (A) Password Credentials
-     |
-     v
-+---------+                                  +---------------+
-|         |>--(B)---- Resource Owner ------->|               |
-|         |         Password Credentials     | Authorization |
-| Client  |                                  |     Server    |
-|         |<--(C)---- Access Token ---------<|               |
-|         |    (w/ Optional Refresh Token)   |               |
-+---------+                                  +---------------+
-
-Figure 5: Resource Owner Password Credentials Flow
-
-
-   (A)  The resource owner provides the client with its username and
-        password.
-
-   (B)  The client requests an access token from the authorization
-        server's token endpoint by including the credentials received
-        from the resource owner.  When making the request, the client
-        authenticates with the authorization server.
-
-   (C)  The authorization server authenticates the client and validates
-        the resource owner credentials, and if valid, issues an access
-        token.
-
-https://tools.ietf.org/html/rfc6749#section-4.3
-```
-
-
+As a response, Access Token with refresh token will be returned.
 
 ##<a name="implicit">Implicit Grant
-
-Below is the flow defined in RFC6749.
-In personium.io,[Authorization Endpoint](#authorizationendpoint) and [Token Endpoint](#tokenendpoint) exists on each cells you created.
-
 
 ```text
 +----------+
@@ -98,6 +82,10 @@ parts as they pass through the user-agent.
 
 Figure 4: Implicit Grant Flow
 
+https://tools.ietf.org/html/rfc6749#section-4.2
+
+```
+
 The flow illustrated in Figure 4 includes the following steps:
 
 (A)  The client initiates the flow by directing the resource owner's
@@ -131,9 +119,9 @@ The flow illustrated in Figure 4 includes the following steps:
 
 (G)  The user-agent passes the access token to the client.
 
-https://tools.ietf.org/html/rfc6749#section-4.2
+##<a name="refresh">Refresh Token
 
-```
+
 
 
 ##<a name="tokenendpoint">Token Endpoint
