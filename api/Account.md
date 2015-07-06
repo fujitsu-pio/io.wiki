@@ -3,7 +3,8 @@
 * [Search Account](#search)
 * [Update Account](#update)
 * [Delete Account](#delete)
-
+* [Change Password](#changepw)
+* [Account Privilege Promotion](#privilegepromotion)
 
 ##<a name="create">Create  Account
 
