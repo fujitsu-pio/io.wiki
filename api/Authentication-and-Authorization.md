@@ -13,8 +13,8 @@ There are two types of access token. Trans-cell token is used for the authorizat
 |Refresh Token|Token used for refreshing the token which already issued|24 hour||
 
 ######Note
-To accept trans-cell token, configuration ("external cell", "relation", "external role"...etc) is required.
-To accept trans-cell token issued by the different server, X509 certificate need to be signed by same CA.
+* To accept trans-cell token, configuration ("external cell", "relation", "external role"...etc) is required.
+* To accept trans-cell token issued by the different server, X509 certificate need to be signed by same CA as issued server.
 
 ##<a name="registration">Client Registration & Authentication
 
