@@ -4,6 +4,8 @@
 
 [Authentication & Authorization](https://github.com/personium/io/wiki/Authentication-and-Authorization)
 
+[Account](https://github.com/personium/io/wiki/Account)
+
 Common Specification
 
 [OData Common Query](https://github.com/personium/io/wiki/OData-Common-Query)
