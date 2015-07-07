@@ -633,7 +633,7 @@ Change the password of an Account.
 
 ######Notes
 
-* We normally use [Update Account](#update) API to change password, but this API is used for management of system 
+* We normally use [Update Account](#update) API to change password, but this API is used for management of system
 
 ###Requirements
 
@@ -828,8 +828,8 @@ XML
 |Node Name|Namespace|Node Type|Description|Child elements|Notes|
 |:------|:---|:-----|:----|:---|:-----|
 |multistatus|D:|Elements|root of multistatus|response(1 or multiple)||
-|response|D:|Elements|Contents of multistatus|prop(multiple)||
-|href|D:|Elements|Resourse URL where PROPPATCH is executed |prop(multiple)||
+|response|D:|Elements|Contents of multistatus|href, propstat||
+|href|D:|Elements|Resourse URL where PROPPATCH is executed |||
 |propstat|D:|Elements|Results of property settings|prop, status||
 |prop|D:|Elements|Contents of property settings||Describe as follows:<br>When 'set', keys and values <br><br>When 'remove', keys which are removed|
 |status|D:|Elements|Status code of property settings||Return 200 in case of success|
@@ -849,7 +849,7 @@ XML
 ```XML
 <multistatus xmlns="DAV:">
     <response>
-        <href>http://localhost:9998/testcell1/box1/patchcol</href>
+        <href>http://fqdn/cell/box/col</href>
         <propstat>
             <prop>
                 <Z:Author xmlns:dc="urn:x-dc1:xmlns" xmlns:D="DAV:" xmlns:Z="http://www.w3.com/standards/z39.50/">Author1 update</Z:Author>
