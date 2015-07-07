@@ -1,8 +1,8 @@
 ##<a name="overview">Overview
 
-Personium.io use the OAuth2 Authorization Framework, the industry standard, to allow many types of application to access resources on personium.io in secure way. Currently, personium.io supports 2 types of grant "Resouce Owner Password Credentials Grant" and "Implicit Grant".
+Personium.io uses the OAuth2 Authorization Framework, the industry standard, to allow many types of application to access resources on personium.io in secure way. Currently, personium.io supports 2 types of grant "Resouce Owner Password Credentials Grant" and "Implicit Grant".
 
-Also, personium.io specify two types of access token to achieve authorization based on the trust between cells.
+Also, personium.io specifies two types of access token to achieve authorization based on the trust between cells.
 
 * **cell local token**, used for accessing cell which issued the token.  
 * **trans-cell token**, used for sending other cell to obtain cell local token of the cell.
