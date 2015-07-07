@@ -47,9 +47,6 @@ Create a Role used for client authentication in the cell and link to the account
 
 ##<a name="grant">Grant Flow
 
-To the token
-
-
 ###<a name="ropc">Resouce Owner Password Credentials Grant
 
 1.  Client send requests to the [token endpoint](#tokenendpoint) of the cell which contain the resource with following.
