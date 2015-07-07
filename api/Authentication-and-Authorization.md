@@ -26,9 +26,7 @@ Following steps are required to register client.
 #####1. Create a cell used for client registration & authentication (application cell)
 * Create a cell.
 * Create an account used for client authentication in the cell.
-* If client authentication level is "confidential", then create a roll which name is "confidentialClient" and box is "\__".
-
-Create a Role used for client authentication in the cell and link to the account created.
+* If client authentication level is "confidential", then create a roll which name is "confidentialClient" and box is "\__" and link it to the account created.
 
 #####2. Set client information and client authentication requirement level to the resource.
 * Set URL of the application cell as schema to the box which is accessed from the client.
