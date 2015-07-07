@@ -18,10 +18,9 @@ There are two types of access token. Trans-cell token is used for the authorizat
 
 ##<a name="registration">Client Registration & Authentication
 
-To initiate flow, Client registration is required for authenticate client.
-For Resource Owner Password Credentials, it is possible to allow access from non-registered client.
+Client registration is required for authenticate client. For Resource Owner Password Credentials, it is also possible to allow access from non-registered client.
 
-Following steps are required to register client.
+To register client, following steps are required.
 
 #####1. Create a cell used for client registration & authentication (application cell)
 * Create a cell.
