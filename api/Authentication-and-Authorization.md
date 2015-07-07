@@ -84,9 +84,6 @@ It is possible to refresh the token if access token is not expired.
 * Refresh token.
 
 ######Note
-
-**Account**
-
 If Account/Password authentication fails, authentiation request for the account will be locked for 1 second.If authentication is requested while account is locked, error will be returned and lock period will be extend for 1 second.
 
 
