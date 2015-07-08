@@ -8,9 +8,11 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 
 ####Authentication & Authorization
-[Client-Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
 
 [OAuth2.0](https://github.com/personium/io/wiki/OAuth2.0)
+
+[Client-Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
+
 
 
 ###Deployment
