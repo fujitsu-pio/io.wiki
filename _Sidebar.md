@@ -1,6 +1,6 @@
 Overview
 
-[User Account Authentication & Authorization](https://github.com/personium/io/wiki/User-Account-Authentication-and-Authorizarion)
+[User Account Authentication & Authorization](https://github.com/personium/io/wiki/User-Account-Authentication-&-Authorizarion)
 
 [Important Information](https://github.com/personium/io/wiki/Important-Information)
 
