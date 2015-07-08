@@ -155,8 +155,20 @@ JSON
 }
 ```
 
-#####Error
+###Error Response
 
+#####Status Code
+|Status Code|Message|Description|
+|:----------|:------|:----------|
+|400|Bad Request|request was invlid|
+|404|Not Found|Non-exsiting resource was specified|
+|405|Method Not Allowed|requested method is not allowed|
+|503|Service Unavailable|Server could not process the request.(multiple access etc.. )|
+
+#####Status Code
+|Status Code|Message|Description|
+|:----------|:------|:----------|
+|400|Bad Request|request was invlid|
 
 ##<a name="authorizationendpoint">Authorization Endpoint
 
