@@ -28,6 +28,9 @@ Before initiating flow, please [register client](https://github.com/personium/io
 
 2. As a response, access token with refresh token will be returned.
 
+#####Notes
+ For Resource Owner Password Credentials, it is also possible to allow access from non-registered client.
+
 ###<a name="implicit">Implicit Grant
 
 1. Browser send GET request to the [authorization endpoint]() of the cell with redirect uri defined in [client registration](#registration) and required parameters.Then, endpoint returns HTML Page which contains the login form.
