@@ -17,33 +17,9 @@ There are two types of access token and refresh token. Trans-cell token is used 
 * To accept trans-cell token, configuration ("external cell", "relation", "external role"...etc) is required.
 * To accept trans-cell token issued by the different server, X509 certificate need to be signed by same CA as issued server.
 
-##<a name="registration">Client Registration & Authentication
-
-Client registration is required for authenticate client. For Resource Owner Password Credentials, it is also possible to allow access from non-registered client.
-
-To register client, following steps are required.
-
-#####1. Create a cell used for client registration & authentication (application cell)
-* Create a cell.
-* Create an account used for client authentication in the cell.
-* If client authentication level is "confidential", then create a roll which name is "confidentialClient" and box is "\__" and link it to the account created.
-
-#####2. Set client information and client authentication requirement level to the resource.
-* Set URL of the application cell as schema to the box which is accessed from the client.
-* Set client authentication requirement level to the resource. More details, see [ client authentication requirement level]().
-* This cell can be same cell of the application cell or not.
-
-#####3. Deploy HTML File (For Implicit Grant Only)
-* Deploy HTML File with embedded Javascript which returns access token to the application cell.
-  * URL of the HTML File is the "Redirection URI" which is used in the flow.
-
-#####4. Retrieve client authentication information when required.
-
-* Send authentication requests to the [token endpoint](#tokenendpoint) of the application cell with created account with following.
-  * "client secret", used in [Resouce Owner Password Credentials Grant]() is the token in response body.
-  * "client id" is the URL of the application cell.
-
 ##<a name="grant">Grant Flow
+
+Before initiating flow, please [register client](https://github.com/personium/io/wiki/Client-Registration-&-Authentication) if client authentication is required.
 
 ###<a name="ropc">Resouce Owner Password Credentials Grant
 
