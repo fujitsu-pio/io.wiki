@@ -1,4 +1,4 @@
-##<a name="overview">Overview
+##<a name="oauth2.0">OAuth2.0
 Personim.io use the OAuth2 Authorization Framework, the industry standard, to allow many types of application to access resources on personium.io in secure way.
 
 In addition, personium.io provide authorization flow based on the trust between cells.
