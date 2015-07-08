@@ -3,8 +3,8 @@ Personim.io use the OAuth2 Authorization Framework, the industry standard, to al
 
 In addition, personium.io provide authorization flow based on the trust between cells.
 
-##<a name="token type">Privileage and Token
-There are four types of access token. Trans-cell. token is used for the authorization based on the trust between cells.
+##<a name="token type">Access Token
+There are two types of access token and refresh token. Trans-cell token is used for the authorization based on the trust between cells.
  
 |Token Type|Description|Expire Date|
 |:---------|:----------|:---------|
