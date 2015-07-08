@@ -1,6 +1,6 @@
 Overview
 
-[User Account Authentication & Authorization](https://github.com/personium/io/wiki/User-Account-Authentication-&-Authorizarion)
+[OAuth2.0 & Extension](https://github.com/personium/io/wiki/OAuth2.0-&-Extension)
 
 
 Deployment
