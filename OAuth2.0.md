@@ -6,7 +6,7 @@ In addition, personium.io provide authorization flow based on the trust between 
 To let client access to the resource, access token is required.
 There are two types of access token and refresh token. Trans-cell token is used for the authorization based on the trust between cells.
  
-|Token Type|Description|Expire Date|
+|Token Type|Description|Expiration Date|
 |:---------|:----------|:---------|
 |Cell local Token|Access token valid in the cell which issued the token.|1 hour|
 |Trans-cell Token|Access token valid in the target cell which is specified by the issued cell.|1 hour|
