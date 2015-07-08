@@ -1,5 +1,3 @@
-Client registration is required for authenticate client. For Resource Owner Password Credentials, it is also possible to allow access from non-registered client.
-
 To register client, following steps are required.
 
 #####1. Create a cell used for client registration & authentication (application cell)
