@@ -1,7 +1,10 @@
 Overview
 
-[OAuth2.0 & Extension](https://github.com/personium/io/wiki/OAuth2.0-&-Extension)
+Authentication & Authorization
 
+[Client-Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
+
+[OAuth2.0](https://github.com/personium/io/wiki/OAuth2.0)
 
 Deployment
 
