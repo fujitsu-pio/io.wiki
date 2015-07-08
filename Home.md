@@ -6,6 +6,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 ###Overview
 
+[User-Account-Authentication-&-Authorizarion](https://github.com/personium/io/wiki/User-Account-Authentication-&-Authorizarion)
 [Important Information](https://github.com/personium/io/wiki/Important-Information)
 
 
