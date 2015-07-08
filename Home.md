@@ -18,10 +18,6 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 [Local Deployment with Vagrant](https://github.com/personium/io/wiki/Local-Deployment-with-Vagrant)
 
 
-
-[Local Deployment with Vagrant](https://github.com/personium/io/wiki/Local-Deployment-with-Vagrant)
-
-
 ###Development
 
 [API Reference](http://personium.io/docs/)
