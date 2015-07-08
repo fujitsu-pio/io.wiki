@@ -6,9 +6,11 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 ###Overview
 
-[User Account Authentication & Authorizarion](https://github.com/personium/io/wiki/User-Account-Authentication-&-Authorizarion)
 
-[Important Information](https://github.com/personium/io/wiki/Important-Information)
+####Authentication & Authorization
+[Client-Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
+
+[OAuth2.0](https://github.com/personium/io/wiki/OAuth2.0)
 
 
 ###Deployment
