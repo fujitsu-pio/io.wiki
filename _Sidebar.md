@@ -1,4 +1,4 @@
-Introduction
+Overview
 
 [Concepts](https://github.com/personium/io/wiki/Concepts)
 
