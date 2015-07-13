@@ -20,7 +20,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 [Installation Information](https://github.com/personium/io/wiki/Deployment-Information)
 
-[Local installation with Vagrant](https://github.com/personium/io/wiki/Local-Deployment-with-Vagrant)
+[Install to Local Machine](https://github.com/personium/io/wiki/Install-to-Local-Machine)
 
 ### User Guide
 
