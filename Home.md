@@ -6,8 +6,6 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 ###Overview
 
-Introduction
-
 [Concepts](https://github.com/personium/io/wiki/Concepts)
 
 [Access Control Model](https://github.com/personium/io/wiki/Access-Control-Model)
