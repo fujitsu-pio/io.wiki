@@ -27,4 +27,4 @@ Personium.io adopts elasticsearch for storing data for scalability.
 
 ###Personal Data Store
 
-Personium.io work as Personal Data Store(PDS)
+Ready for Personal Data Store(PDS)
