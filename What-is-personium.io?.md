@@ -1,5 +1,3 @@
-##What is personium.io?
-
 Personium.io is an open source BaaS(backend-as-a-Service) software, written in Java .
 
 
