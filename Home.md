@@ -18,7 +18,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 [API Reference](http://personium.io/docs/)
 
-[personium.io Concepts](https://github.com/personium/io/wiki/Concepts)
+[Personium.io Concepts](https://github.com/personium/io/wiki/Concepts)
 
 [Access Control Model](https://github.com/personium/io/wiki/Access-Control-Model)
 
