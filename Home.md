@@ -27,4 +27,4 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 [Client-Registration Guide](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
 
 
-### [API Reference](http://personium.io/docs/)
+[API Reference](http://personium.io/docs/)
