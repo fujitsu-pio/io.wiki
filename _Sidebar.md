@@ -6,7 +6,6 @@ Overview
 
 [OAuth2.0](https://github.com/personium/io/wiki/OAuth2.0)
 
-[Client-Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
 
 
 Deployment
@@ -15,6 +14,8 @@ Deployment
 
 [Local Deployment with Vagrant](https://github.com/personium/io/wiki/Local-Deployment-with-Vagrant)
 
-Development
+User Guide
 
 [API Reference](http://personium.io/docs/)
+
+[Client-Registration Guide](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
