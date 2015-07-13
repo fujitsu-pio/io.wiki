@@ -14,7 +14,7 @@ Installation Guide
 
 [Installation Information](https://github.com/personium/io/wiki/Deployment-Information)
 
-[Install to Local Machine with Vagrant](https://github.com/personium/io/wiki/Install-to-Local-Machine-with-Vagrant)
+[Install to Local Machine](https://github.com/personium/io/wiki/Install-to-Local-Machine)
 
 User Guide
 
