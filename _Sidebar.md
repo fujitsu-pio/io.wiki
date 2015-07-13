@@ -4,7 +4,7 @@ Overview
 
 Installation Guide
 
-[README Before Instalation](https://github.com/personium/io/wiki/Readme-Before-Instllation)
+[Readme Before Instalation](https://github.com/personium/io/wiki/Readme-Before-Instllation)
 
 [Install to Local Machine](https://github.com/personium/io/wiki/Install-to-Local-Machine)
 
