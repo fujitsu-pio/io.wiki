@@ -4,7 +4,7 @@ Our team is now preparing more documents(including server deployment and develop
 
 Also, if you have any questions, please ask us at our [google group](https://groups.google.com/forum/?hl=en#!forum/personium-io).
 
-Overview
+### Overview
 
 [Introduction](https://github.com/personium/io/wiki/Introduction)
 
@@ -16,14 +16,15 @@ Overview
 
 
 
-Installation Guide
+### Installation Guide
 
 [Installation Information](https://github.com/personium/io/wiki/Deployment-Information)
 
 [Local installation with Vagrant](https://github.com/personium/io/wiki/Local-Deployment-with-Vagrant)
 
-User Guide
-
-[API Reference](http://personium.io/docs/)
+### User Guide
 
 [Client-Registration Guide](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
+
+
+### [API Reference](http://personium.io/docs/)
