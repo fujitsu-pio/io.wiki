@@ -10,7 +10,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 ###Installation Guide
 
-[Installation Information](https://github.com/personium/io/wiki/Deployment-Information)
+[Readme Before Instalation](https://github.com/personium/io/wiki/Readme-Before-Instllation)
 
 [Install to Local Machine](https://github.com/personium/io/wiki/Install-to-Local-Machine)
 
