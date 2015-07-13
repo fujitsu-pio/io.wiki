@@ -6,7 +6,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 ###Overview
 
-[What is personium.io?](https://github.com/personium/io/wiki/What-is-personium.io%3F)
+[Introduction](https://github.com/personium/io/wiki/Introduction)
 
 ###Installation Guide
 
