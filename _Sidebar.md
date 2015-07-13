@@ -18,5 +18,5 @@ User Guide
 
 [OAuth2.0](https://github.com/personium/io/wiki/OAuth2.0)
 
-[Client-Registration Guide](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
+[Client Registration and Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
 
