@@ -18,5 +18,5 @@ User Guide
 
 [Authentication & Authorization](https://github.com/personium/io/wiki/Authentication-&-Authorization)
 
-[Client Registration and Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
+[Client Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
 
