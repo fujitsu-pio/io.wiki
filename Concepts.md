@@ -3,7 +3,7 @@ A unit is a system infrastructure which runs personium.io which have a unique FQ
 
 Since personium.io adopts unique distributed architecture, it is possible to create a relationship between units and give privilege based on it.
 
-In a unit, it is possible to create multiple [cell](cell).
+In a unit, it is possible to create multiple [cell](#cell).
 
 ##<a name="cell">Cell
 
@@ -15,7 +15,6 @@ A Cell provides fllowing feature
 * Authentication and authorization, Access Control
 * Data Store for Applications ([Box](#box))
 * Event Processing, Messaging, Script Execution
-
 
 
 
