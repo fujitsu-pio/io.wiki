@@ -8,11 +8,11 @@ Overview
 
 
 
-Deployment
+Installation Guide
 
-[Deployment Information](https://github.com/personium/io/wiki/Deployment-Information)
+[Installation Information](https://github.com/personium/io/wiki/Deployment-Information)
 
-[Local Deployment with Vagrant](https://github.com/personium/io/wiki/Local-Deployment-with-Vagrant)
+[Local installation with Vagrant](https://github.com/personium/io/wiki/Local-Deployment-with-Vagrant)
 
 User Guide
 
