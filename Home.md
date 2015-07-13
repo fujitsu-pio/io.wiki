@@ -8,7 +8,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 [Introduction](https://github.com/personium/io/wiki/Introduction)
 
-Installation Guide
+###Installation Guide
 
 [Installation Information](https://github.com/personium/io/wiki/Deployment-Information)
 
