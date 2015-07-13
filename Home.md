@@ -16,8 +16,6 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 ###User Guide
 
-[API Reference](http://personium.io/docs/)
-
 [Personium.io Concepts](https://github.com/personium/io/wiki/Personium.io-Concepts)
 
 [User & Access Control](https://github.com/personium/io/wiki/User-&-Access-Control)
@@ -25,3 +23,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 [Authentication & Authorization](https://github.com/personium/io/wiki/Authentication-&-Authorization)
 
 [Client Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
+
+###API
+
+[API Reference](http://personium.io/docs/)
