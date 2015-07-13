@@ -24,5 +24,5 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 [OAuth2.0](https://github.com/personium/io/wiki/OAuth2.0)
 
-[Client-Registration Guide](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
+[Client-Registration](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
 
