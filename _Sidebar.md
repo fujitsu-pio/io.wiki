@@ -1,6 +1,6 @@
 Introduction
 
-[Pesonium.io Concepts](https://github.com/personium/io/wiki/Concepts)
+[Concepts](https://github.com/personium/io/wiki/Concepts)
 
 [OAuth2.0](https://github.com/personium/io/wiki/OAuth2.0)
 
