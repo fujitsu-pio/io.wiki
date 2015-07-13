@@ -12,7 +12,7 @@ User Guide
 
 [API Reference](http://personium.io/docs/)
 
-[Concepts](https://github.com/personium/io/wiki/Concepts)
+[Personium.io Concepts](https://github.com/personium/io/wiki/Personium.io-Concepts)
 
 [Access Control Model](https://github.com/personium/io/wiki/Access-Control-Model)
 
