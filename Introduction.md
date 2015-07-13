@@ -10,6 +10,8 @@ Personium.io provides general-purpose web API which required for application dev
 You can use these APIs without writing server-side code or SQL language.
 What you need to do is only installing personium.io to your server.
 
+
+
 ###Based on Standard
 
 Personium's API is build on international standard.
@@ -25,4 +27,4 @@ Personium.io adopts elasticsearch for storing data for scalability.
 
 ###Personal Data Store
 
-Personium.io work as Personal Data Store(PDS) 
+Personium.io work as Personal Data Store(PDS)
