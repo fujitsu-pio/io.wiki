@@ -2,14 +2,6 @@ Overview
 
 [Introduction](https://github.com/personium/io/wiki/Introduction)
 
-[Concepts](https://github.com/personium/io/wiki/Concepts)
-
-[Access Control Model](https://github.com/personium/io/wiki/Access-Control-Model)
-
-[OAuth2.0](https://github.com/personium/io/wiki/OAuth2.0)
-
-
-
 Installation Guide
 
 [Installation Information](https://github.com/personium/io/wiki/Deployment-Information)
@@ -20,4 +12,11 @@ User Guide
 
 [API Reference](http://personium.io/docs/)
 
+[Concepts](https://github.com/personium/io/wiki/Concepts)
+
+[Access Control Model](https://github.com/personium/io/wiki/Access-Control-Model)
+
+[OAuth2.0](https://github.com/personium/io/wiki/OAuth2.0)
+
 [Client-Registration Guide](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
+
