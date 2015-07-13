@@ -10,12 +10,12 @@ In a unit, it is possible to create multiple [cell](#cell).
 A cell is a fundamental concepts of personium.io.
 Each Cells are independent as if they are different tenant in multi-tenancy model.
 
-A Cell provides fllowing feature
+A Cell provides following feature
 
-* Authentication and authorization, Access Control
+* Authentication and authorization
+* Access Control
 * Data Store for Applications ([Box](#box))
 * Event Processing, Messaging, Script Execution
-
 
 
 ##<a name="Box">Box
