@@ -12,6 +12,8 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 [Readme Before Instalation](https://github.com/personium/io/wiki/Readme-Before-Instllation)
 
+[Build from Source](https://github.com/personium/io/wiki/Build-from-Source)
+
 [Install to Local Machine](https://github.com/personium/io/wiki/Install-to-Local-Machine)
 
 ###User Guide
