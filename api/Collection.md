@@ -7,7 +7,6 @@
 
 ##<a name="create">Create Collection
 
-
 ##<a name="move">Move Collection
 
 ###Overview
@@ -41,7 +40,7 @@ MOVE
 |Header Name|Description|Value|Required|Notes|
 |:------|:---|:-----|:----|:---|
 |Destination|Destination Header|Absolute URI|Yes|Specifies a WebDAV collection (directory) name or a file name moved/renamed toward.|
-|Overwrite|Overwite Header|"T" or "F"|No|If destination URI already exists, specifies to overwrite("T") or not overwrite("F"). <br>Default is "F". (This specification is not complied with RFC)|
+|Overwrite|Overwrite Header|"T" or "F"|No|If resources in destination URI already exist, specifies to overwritable("T") or not overwritable("F"). <br>Default is "F". (This specification is not complied with RFC)|
 |Depth|Move depth|"infinity"|No|Specifies the depth of moving elements in case a collection moved. Default is "infinity"|
 |Authorization|Specified when use Token Authentication <br>or Basic Authentication|Bearer {Token Value}<br>Basic {Basic Credential}|No|{Token Value} is obtained from Authentication API <br>{Basic Credential} is specified with Account name and password encoded in BASE64 |
 
@@ -98,11 +97,11 @@ In case of the other errors, please check following page.
 |X-Dc-Version|API version||
 
 #####Response Body
-* When succeeded, no response returned,
+* In success of request, no response body returned,
 
-* When error occer (except Multi-Status), error messages are returned.
+* When error occer (except Multi-Status), error messages returned.
 
-* When errors occur in proccessing , Multi-status (207) returned, the response body samples is below:
+* When some errors occur in proccessing, Multi-status (207) returned, the response body samples is below:
 
 ```
 HTTP/1.1 207 Multi-Status 
