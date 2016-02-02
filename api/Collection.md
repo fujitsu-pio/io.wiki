@@ -29,7 +29,7 @@ write  (both collections **moved from** and **moved toward**)
 or
 
 ```URL
-/{Cell_name}/{Box_name}/{Collection_name}/{File_name}
+/{Cell_name}/{Box_name}/{Collection_name}/{path}/{to}/{File_name}
 ```
 
 #####Method
