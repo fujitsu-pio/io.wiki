@@ -46,7 +46,7 @@ MOVE
 
 |Header Name|Description|Value|Required|Notes|
 |:------|:---|:-----|:----|:---|
-|Destination|Destination Header|Absolute URI|Yes|This header specifies a WebDAV collection (directory) name or a file name moved/renamed toward.|
+|Destination|Destination Header|Absolute URI|Yes|Specifies a WebDAV collection (directory) name or a file name moved/renamed toward.|
 |Overwrite|Overwite Header|"T" or "F"|No|If destination URI already exists, specifies to overwrite("T") or not overwrite("F"). <br>Default is "F". (This specification is not complied with RFC)|
 |Depth|Move depth|"infinity"|No|Specifies the depth of moving elements in case a collection moved. Default is "infinity"|
 |Authorization|Specified when use Token Authentication <br>or Basic Authentication|Bearer {Token Value}<br>Basic {Basic Credential}|No|{Token Value} is obtained from Authentication API <br>{Basic Credential} is specified with Account name and password encoded in BASE64 |
@@ -56,19 +56,20 @@ MOVE
 none 
 
 #####CURL Example
-   ######Rename collection (end slash is required)
+
+###### Rename collection (end slash is required)
    ```curl
    curl -X MOVE "http://[FQDN]/[cell]/[box]/[collection]/[old_name]/" 
    -H "Destination:http://[FQDN]/[cell]/[box]/[collection]/[new_name]/" -i -k -s
    ```
 
-   ######Rename file 
+###### Rename file 
    ```curl
    curl -X MOVE "http://[FQDN]/[cell]/[box]/[collection]/[dir]/old.txt"
    -H "Destination:http://[FQDN]/[cell]/[box]/[collection]/[dir]/new.txt" -i -k -s
    ```
 
-   ######Move file 
+###### Move file 
    ```curl
    curl -X MOVE "http://[FQDN]/[cell]/[box]/[collection]/[from]/file.txt"
    -H "Destination:http://[FQDN]/[cell]/[box]/[collection]/[to]/file.txt" -i -k -s
@@ -80,11 +81,11 @@ none
 
 |Code|Message|Description|Notes|
 |:---|:------|:----------|:----|
-|201 |Created|Succeeded to move, the new resouce was made.||
-|204 |No Content|Succeeded to move, resource was overwited.||
+|201 |Created|Succeeded to move, the new resource was made.||
+|204 |No Content|Succeeded to move, resource was overwrited.||
 |400 |Bud Request|Some requset header values are invalid. |In case of a different server name is specified in `Destination` header from executing server.|
 |409 |Conflict|There is no collection/Cell specified in `Destination` header value.||
-|412 |Precondition Failed|Destination URI resource is already exist, but overwrite was forbidden (Overwrite header value is "F").||
+|412 |Precondition Failed|Destination URI resource is already exist, but overwrite was forbidden (`Overwrite` header value is "F").||
 
 In case of the other errors, please check following page.
 
@@ -120,7 +121,7 @@ HTTP/1.1 207 Multi-Status
     </d:response> 
   </d:multistatus> 
 ```
-* The other cases of error (), error messages are returned.
+* The other cases of error  error messages are returned.
 
 
 ##<a name="setproperties">Set Collection Properties

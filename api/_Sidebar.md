@@ -6,6 +6,8 @@
 
 [Account](https://github.com/personium/io/wiki/Account)
 
+[Collection](https://github.com/personium/io/wiki/Collection)
+
 Common Specification
 
 [OData Common Query](https://github.com/personium/io/wiki/OData-Common-Query)
