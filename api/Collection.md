@@ -13,7 +13,7 @@
 ###Overview
 
 Move/rename WebDAV Collections/including files.
-This method 
+(Cannot change any properties of a collecion or files resource by Move method).
 
 ######Notes
 
