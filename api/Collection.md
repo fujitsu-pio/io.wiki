@@ -17,7 +17,7 @@ Move/rename WebDAV Collections/including files.
 
 ###Requirements
 
-write  (both collections **moved from** and **moved toward**)
+write  (both collections moved **from** and **to**)
 
 ###Request
 
