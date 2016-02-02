@@ -13,13 +13,7 @@
 ###Overview
 
 Move/rename WebDAV Collections/including files.
-(Cannot change any properties of a collecion or files resource by Move method).
-
-######Notes
-
-* Content-Type header is treated as application/json. Request body is accepted only in json format.
-* Content-Type header of the response is always application/json. The response body appears in json format.
-* If you specify an atom as a $format query option, correctness of the response is not confirmed.
+(Cannot change any properties of a collecion/files resources by Move method).
 
 ###Requirements
 
@@ -106,7 +100,9 @@ In case of the other errors, please check following page.
 #####Response Body
 * When succeeded, no response returned,
 
-* In case of Multi-status responce (207), when errors occur in proccessing, response body samples is below:
+* When error occer (except Multi-Status), error messages are returned.
+
+* When errors occur in proccessing , Multi-status (207) returned, the response body samples is below:
 
 ```
 HTTP/1.1 207 Multi-Status 
@@ -121,7 +117,6 @@ HTTP/1.1 207 Multi-Status
     </d:response> 
   </d:multistatus> 
 ```
-* The other cases of error  error messages are returned.
 
 
 ##<a name="setproperties">Set Collection Properties
