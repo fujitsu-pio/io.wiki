@@ -115,11 +115,11 @@ This new API Reference will be available soon.
 
 
 #### Collection
-* [Create Collection]()
-* [Move Collection]()
-* [Set Collection Properties]()
-* [Retrieve Collection Properties]()
-* [Delete Collection]()
+* [Create Collection](https://github.com/personium/io/wiki/Collection#create)
+* [Move Collection](https://github.com/personium/io/wiki/Collection#move)
+* [Set Collection Properties](https://github.com/personium/io/wiki/Collection#setproperties)
+* [Retrieve Collection Properties](https://github.com/personium/io/wiki/Collection#retrieveproperties)
+* [Delete Collection](https://github.com/personium/io/wiki/Collection#delete)
 
 
 #### Files
