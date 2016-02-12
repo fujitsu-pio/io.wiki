@@ -48,9 +48,10 @@ x-www-form-urlencoded
 
 |Property Name|Description|Required|Value Type|Valid value|
 |:------------|:----------|:-------|:----|:----|
-|grant_type|authentiation type|Yes|String|password|
-|username|name of the registered account|Yes|String|name of the account|
-|password|password of the registered account|Yes|String|password of the account|
+|grant_type|authentiation type|Yes|String|password<br>urn:x-dc1:oidc:google|
+|username|name of the registered account|Yes(when grant_type=password)|String|name of the account|
+|password|password of the registered account|Yes(when grant_type=password)|String|password of the account|
+|id_token| Open ID Connect ID Token |Yes(when grant_type=urn:x-dc1:oidc:google)|JSON Web Token |JWT Formed ID Token|
 |dc_target|By specifying the target of the trans-cell token, trans-cell token will be returned in response|No|String|URL of the target cell|
 |client_id|specify client_id for client authentication|No|String|URL of the Application cell used for client authentiation|
 |client_secret|specify client_secret for client authentiation|No|String|Token obtained from Application cell used for client authentiation|
@@ -75,6 +76,10 @@ grant_type=password&username=exampleuser&password=examplepassword
 #####Example (issue cookie)
 ```text
 grant_type=password&username=exampleuser&password=examplepassword&dc_cookie=true
+```
+#####Example (Open ID Connect(Google) Authentication )
+```text
+grant_type=urn:x-dc1:oidc:google&id_token=IDTOKEN
 ```
 
 
@@ -168,7 +173,7 @@ JSON
 #####Status Code
 |Status Code|Message|Description|
 |:----------|:------|:----------|
-|400|Bad Request|request was invlid|
+|400|Bad Request|request was invalid|
 
 ##<a name="authorizationendpoint">Authorization Endpoint
 

@@ -11,7 +11,7 @@ Run maven package, then `core/target/dc1-core.war` is created.
 
 ```bash
 $ cd ./io/core
-$ mvn package
+$ mvn package -DskipTests=true
 ```
 
 #### engine
@@ -20,5 +20,5 @@ Run maven package, then `engine/target/dc1-engine.war` is created.
 
 ```bash
 $ cd ./io/engine
-$ mvn package
+$ mvn package -DskipTests=true
 ```
