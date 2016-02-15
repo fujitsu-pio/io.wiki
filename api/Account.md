@@ -64,6 +64,7 @@ JSON
 |Property Name|Description|Value|Required|Notes|
 |:------------|:----------|:-------|:----|:----|
 |Name|Account Name|Number of digits: 1-128<br>Character types: a single-byte alphanumeric characters, \-(hyphen characters),\_(underscore characters)<br>First character must not be "\_" or ":|Yes||
+|Type|Type of Accout|`basic`(Authenticated by ID/PW)<br>`oidc:google`(Authenticated by Google Open ID Connect) ,<br>or multiple values be separeted by __space__  |No|Default is `basic`.<br> |
 |LastAuthenticated|The time of last logged in|The Format is  /Date({Long type timestamp})/<br>The valid {Long type timestamp} value is from -6847804800000(1753-01-01T00:00:00.000Z) to 253402300799999(9999-12-31T23:59:59.999Z)|No|Default is null|
 
 
