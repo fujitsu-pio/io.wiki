@@ -28,6 +28,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 ###API Reference
 
-[-1.4.1](http://personium.io/docs/api/1.3.25/)
+[1.4.1 or before](http://personium.io/docs/api/1.3.25/)
 
-[1.4.2-](http://personium.io/docs/api/1.4.2/)
+[1.4.2 or later ](http://personium.io/docs/api/1.4.2/)
+
