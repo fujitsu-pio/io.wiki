@@ -30,4 +30,4 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 [API Reference (1.3.25)](http://personium.io/docs/api/1.3.25/)
 
-[API Reference (1.4.2 ](http://personium.io/docs/api/1.4.2/)
+[API Reference (1.4.2) ](http://personium.io/docs/api/1.4.2/)
