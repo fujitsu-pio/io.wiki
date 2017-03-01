@@ -20,6 +20,8 @@ User Guide
 
 [Client Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
 
-API
+###API Reference
 
-[API Reference](http://personium.io/docs/)
+[-1.4.1](http://personium.io/docs/api/1.3.25/)
+
+[1.4.2-](http://personium.io/docs/api/1.4.2/)
