@@ -28,4 +28,4 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 ###API
 
-[API Reference](http://personium.io/docs/)
+[API Reference](http://personium.io/docs/api/1.3.25/)
