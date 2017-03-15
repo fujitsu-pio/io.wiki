@@ -1,9 +1,9 @@
-##What is personium.io?
+## What is personium.io?
 
 Personium.io is an open source BaaS(backend-as-a-Service) software, written in Java .
 
 
-###No Server Side Development Required
+### No Server Side Development Required
 
 Personium.io provides general-purpose web API which required for application development. For example, it provides authentication/authorization, user management, file and relational data management.  
 
@@ -12,7 +12,7 @@ What you need to do is only installing personium.io to your server.
 
 
 
-###Based on Standard
+### Based on Standard
 
 Personium's API is build on international standard.
 
@@ -21,10 +21,10 @@ Personium's API is build on international standard.
 * OData for relational data
 
 
-###Scalable Infrastructure
+### Scalable Infrastructure
 
 Personium.io adopts elasticsearch for storing data for scalability.
 
-###Personal Data Store
+### Personal Data Store
 
 Ready for Personal Data Store(PDS)
