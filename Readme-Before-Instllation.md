@@ -2,17 +2,17 @@ Please read following information before using personium.io.
 
 
 
-##HTTPS
+## HTTPS
 You must use HTTPS to access personium.io in  for security.
 
-##Master Token/Unit User Token
+## Master Token/Unit User Token
 Master Token/Unit User Token is the token which have special privilage.
 You can execute all api operation with it.(ACL settings will be ignored)
 Thus,keep these token secret(Never embedd with client application)
 
 Also, please change or disable Master Token before using personium.io.
 
-##Status API
+## Status API
 
 This endpoint is designed for administrative access from internal network.
 (no authentication /access control)
@@ -28,9 +28,9 @@ Below are configuration example for nginx
 }
 ```
 
-##Domain and URL
+## Domain and URL
 
-###Transefer original request URL and uri scheme
+### Transefer original request URL and uri scheme
 In case using reverce proxy, please make sure that pass personium.io original host header and uri scheme.
 
 
@@ -45,7 +45,7 @@ Because of its distributed architecture, personium.io stores url information inc
 Please keep domain name after you start using personium.io.
 
 
-###personium.io Unit URL
+### personium.io Unit URL
 
 Please make sure that personium.io unit url is "https://{domainname}/".
 (not "https:/{domainname}/{subdir}/")
@@ -56,7 +56,7 @@ you need to rewrite URL using reverse proxy.
 
 
 
-##dc1-engine Deployment
+## dc1-engine Deployment
 
 You can deploy dc1-engine on same server with dc1-core, or different server.
 For either case, please make sure that
