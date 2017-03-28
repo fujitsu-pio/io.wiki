@@ -1,14 +1,14 @@
-## personium.io wiki
+## Personium wiki
 
 Our team is now preparing more documents(including server deployment and development tutorial).
 
 Also, if you have any questions, please ask us at our [google group](https://groups.google.com/forum/?hl=en#!forum/personium-io).
 
-###Overview
+### Overview
 
 [Introduction](https://github.com/personium/io/wiki/Introduction)
 
-###Installation Guide
+### Installation Guide
 
 [Readme Before Instalation](https://github.com/personium/io/wiki/Readme-Before-Instllation)
 
@@ -16,7 +16,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 [Install to Local Machine](https://github.com/personium/io/wiki/Install-to-Local-Machine)
 
-###User Guide
+### User Guide
 
 [Personium.io Concepts](https://github.com/personium/io/wiki/Personium.io-Concepts)
 
@@ -26,7 +26,7 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 [Client Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
 
-###API Reference
+### API Reference
 
 [1.4.1 or before](http://personium.io/docs/api/1.3.25/)
 
