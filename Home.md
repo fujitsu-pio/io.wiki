@@ -2,7 +2,7 @@
 
 Our team is now preparing more documents(including server deployment and development tutorial).
 
-Also, if you have any questions, please ask us at our [google group](https://groups.google.com/forum/?hl=en#!forum/personium-io).
+Also, if you have any questions, please ask us at our [Community on Slack] (https://goo.gl/forms/ODgVX6eMkRDtReLg1).
 
 ### Overview
 
@@ -28,7 +28,6 @@ Also, if you have any questions, please ask us at our [google group](https://gro
 
 ### API Reference
 
-[1.4.1 or before](http://personium.io/docs/api/1.3.25/)
-
 [1.4.2 or later ](http://personium.io/docs/api/1.4.2/)
 
+[1.4.1 or before](http://personium.io/docs/api/1.3.25/)
