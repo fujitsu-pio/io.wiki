@@ -8,12 +8,12 @@ Personium is an open source PDS (Personal Data Store) / BaaS(Backend-as-a-Servic
 Personium provides general-purpose web API which required for application development. For example, it provides authentication/authorization, user management, file and relational data management.  
 
 You can use these APIs without writing server-side code or SQL language.
-What you need to do is only installing personium.io to your server.
+What you need to do is only to install Personium on your server.
 
 
 ### Based on Standard
 
-Personium's API is build on international standard.
+Personium's API is build on international standards.
 
 * OAuth2.0 for Authorization
 * WebDAV for File operation

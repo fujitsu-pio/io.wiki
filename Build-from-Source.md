@@ -1,9 +1,13 @@
-#### Retrieve Source
+#### Retrieve Source Codes
 
-Clone this repository (https://github.com/personium/io.git)
+Clone the following repositories.
+
+* personium-core (https://github.com/personium/personium-core.git)
+* personium-engine (https://github.com/personium/personium-engine.git)
+
 
 ```bash
-$ git clone https://github.com/personium/io.git
+$ git clone https://github.com/personium/personium-core.git
 ```
 #### core
 

@@ -1,13 +1,15 @@
 #### Overview
 
-This procedure sets up personium.io on 1VM using vagrant + ansible.
-You can easily set up on your machine and try to explore personium.io APIs.
+With this procedure, you can set up a Personium unit on 1VM using vagrant + ansible.
+You can easily set up on your machine and try to explore Personium APIs.
 
 \* This procedure is tested with VirtualBox 4.3.20 and Vagrant 1.7.2.
 
+\* [Sorry this document is outdated.  We are now preparing an update.]
+
 #### Set up
 
-Ok, let's start to set up personium.io!
+Ok, let's start to set up Personium!
 
 1. Download and install VirtualBox. ([Download page](https://www.virtualbox.org/wiki/Downloads))
 
@@ -25,22 +27,20 @@ Ok, let's start to set up personium.io!
 
    \* If your network is under proxy, please read "For proxy environment" below.
 
-
-   \* It sometimes happens that tomcat's start is failed because it takes more than 60 seconds. But tomcat is usually running, so please go to next step ignoring that.
-
+   \* Tomcat sometimes seems to fail starting. I happens when it takes more than 60 seconds. But tomcat is usually running, so please go to next step ignoring that.
 
 	```bash
 	$ cd ./io-vagrant-ansible
 	$ vagrant up
 	```
 
-5. Verify your personium.io is up and running.
+5. Verify your Personium unit is up and running.
 
 	```bash
 	$ curl -X POST "http://localhost:1210/__ctl/Cell" -d "{\"Name\":\"sample\"}" -H "Authorization:Bearer personiumio" -H "Accept:application/json" -i -s
 	```
 
-	If personium.io works fine , 201 response is returned as below. Cell is successfully created!
+	If your Personium unit is successfully set up, 201 response will be returned as below and a Cell will be created!
 
 	```bash
 	HTTP/1.1 201 Created
@@ -52,8 +52,8 @@ Ok, let's start to set up personium.io!
 	DataServiceVersion: 2.0
 	ETag: W/"1-1422275532964"
 	Location: http://localhost:1210/__ctl/Cell('sample')
-	X-Dc-Version: 1.3.20
-	Server: PCS
+	X-Personium-Version: 1.4.2
+	Server: Personium
 
 	{"d":{"results":{"__metadata":{"uri":"http:\/\/localhost:1210\/__ctl\/Cell('sample')","etag":"W\/\"1-1422275532964\"","type":"UnitCtl.Cell"},"Name":"sample","__published":"\/Date(1422275532964)\/","__updated":"\/Date(1422275532964)\/"}}}
 	```
@@ -84,7 +84,6 @@ Before you run `vagrant up` ,
 
 To start processes manually, use following commands.
 
-
         sudo service elasticsearch start
         sudo service logback start
         sudo service memcached_lock start
@@ -93,11 +92,11 @@ To start processes manually, use following commands.
         sudo service tomcat start
 
 
-#### Information of personium.io that you set up
+#### Information of personium that you set up
 
 If you set up personium.io in above procedure , personium.io is constructed as below.
 
-##### About local personium.io
+##### About local Personium
 
 * parameters
 
@@ -107,14 +106,14 @@ If you set up personium.io in above procedure , personium.io is constructed as b
 	|PORT         |1210       |
 	|UnitUserToken|personiumio|
 
-* personium.io modules
+* Personium modules
 
-	Following personium.io modules are deployed on app server.
+	Following Personium modules are deployed on app server.
 
 	|module     |
 	|:----------|
-	|dc1-core   |
-	|dc1-engine |
+	|personium-core   |
+	|personium-engine |
 
 
 ##### About OS and Middleware on VM
@@ -140,4 +139,5 @@ If you set up personium.io in above procedure , personium.io is constructed as b
 
 #### Required host machine's RAM
 
-1GB of host machine's RAM is required to run personium.io.
+1GB of host machine's RAM is required to run Personium.
+
