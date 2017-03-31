@@ -2,7 +2,7 @@
 
 Our team is now preparing more documents(including server deployment and development tutorial).
 
-Also, if you have any questions, please ask us at our [Community on Slack] (https://goo.gl/forms/ODgVX6eMkRDtReLg1).
+Also, if you have any questions, please ask us at our [Community on Slack](https://goo.gl/forms/ODgVX6eMkRDtReLg1).
 
 ### Overview
 
