@@ -27,6 +27,15 @@ Also, if you have any questions, please ask us at our [Community on Slack](https
 [Client Registration & Authentication](https://github.com/personium/io/wiki/Client-Registration-&-Authentication)
 
 ### API Reference
+#### Japanese
+[1.5.0 or later ](https://personium.github.io/ja/apiref/1.5.0/000_Rest_API_Reference.html)
+
+[1.4.2 or later ](http://personium.io/docs/api/1.4.2/)
+
+[1.4.1 or before](http://personium.io/docs/api/1.3.25/)
+
+#### English
+[1.5.0 or later ](https://personium.github.io/en/apiref/1.5.0/000_Rest_API_Reference.html)
 
 [1.4.2 or later ](http://personium.io/docs/api/1.4.2/)
 
