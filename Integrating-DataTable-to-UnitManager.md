@@ -43,3 +43,6 @@ Make sure that noConflict is executed to avoid crashing other jQuery functions.
 
 1. The result.  
 ![first try](./images/first_try.JPG "first try")
+
+# 2nd Investigation  
+1. [Complex header](https://datatables.net/examples/basic_init/complex_header.html) might work.  
