@@ -11,5 +11,6 @@ DataTablesの導入を調査中。
 1. これからの複数言語の対応  
    - 主にBrowserで使用するの管理画面の場合、Djangoなどのtemplate frameworkを導入する。  
    - Deviceで使用するのユーザー画面の場合、下記の軽量のlibraryを導入する。  
-       1. Bootstrap i18n  
-       1. jQuery i18n
+       - Bootstrap i18n?  
+       - [jQuery i18n](https://phraseapp.com/blog/posts/jquery-i18n-what-every-developer-ought-to-know/)  
+       - [i18next](https://www.i18next.com/)  
