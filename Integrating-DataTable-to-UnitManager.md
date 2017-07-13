@@ -40,3 +40,6 @@ Make sure that noConflict is executed to avoid crashing other jQuery functions.
           bScrollCollapse: true        
         });
         new jquery1_12_4.fn.dataTable.FixedColumns(table2);
+
+1. The result.  
+![first try](./images/first_try.JPG "first try")
